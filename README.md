@@ -3,7 +3,7 @@
 > *"In Venice, everyone wears a mask. Only glass tells the truth."*
 
 [![GitHub Repository](https://img.shields.io/badge/GitHub-ShaikHasnain--2007%2Fmaschera-e5b869?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShaikHasnain-2007/maschera)
-[![Live Demo](https://img.shields.io/badge/Play%20Live-Vercel-38f2ff?style=for-the-badge&logo=vercel&logoColor=07070c)](#deployment)
+[![Live Demo](https://img.shields.io/badge/Play%20Live-maschera.vercel.app-38f2ff?style=for-the-badge&logo=vercel&logoColor=07070c)](https://maschera.vercel.app)
 [![Built with Three.js](https://img.shields.io/badge/Engine-Three.js%20%2B%20GLSL-0a1224?style=for-the-badge&logo=three.js&logoColor=e5b869)](https://threejs.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d90429?style=for-the-badge)](./LICENSE)
 
@@ -223,9 +223,9 @@ npm run preview
 ## Deployment
 
 - **GitHub Repository:** https://github.com/ShaikHasnain-2007/maschera
-- **Live Vercel Deployment:** *Pending final deployment link update.*
+- **Live Vercel Deployment:** https://maschera.vercel.app
 
-`vercel.json` is pre-configured for Vite with SPA routing that preserves direct static access to `/assets/` and `/draco/` with immutable cache headers.
+`vercel.json` is pre-configured for Vite with SPA routing that preserves direct static access to `/assets/` and `/draco/` with immutable cache headers. Every push to `main` automatically deploys to production on Vercel.
 
 ---
 
