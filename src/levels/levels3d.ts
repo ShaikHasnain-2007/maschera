@@ -321,10 +321,12 @@ export const LEVELS_3D: LevelDef3D[] = [
       },
     ],
     chandeliers: [
-      { x: 0, y: 7.8, z: -16.0, hasLight: true },
-      { x: 0, y: 7.8, z: 16.0, hasLight: true },
-      { x: -25.8, y: 7.6, z: 0.0, hasLight: true },
-      { x: 25.8, y: 7.6, z: 0.0, hasLight: true },
+      { x: -7.0, y: 7.8, z: -16.0, hasLight: true },
+      { x: 7.0, y: 7.8, z: -16.0, hasLight: false },
+      { x: -7.0, y: 7.8, z: 16.0, hasLight: true },
+      { x: 7.0, y: 7.8, z: 16.0, hasLight: false },
+      { x: -25.8, y: 7.6, z: -4.5, hasLight: true },
+      { x: 25.8, y: 7.6, z: 4.5, hasLight: true },
     ],
     plagueDoctor: {
       x: 0,
